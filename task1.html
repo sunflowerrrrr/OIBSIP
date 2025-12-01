@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cake Delight</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body{
+            background: #fff6fb; 
+            color: #444;
+        }
+
+        header{
+            background: #ffd8e6; 
+            text-align: center;
+            padding: 20px;
+            font-size: 24px;
+            font-weight: bold;
+            color: #7a3b63;
+        }
+
+        .hero{
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .hero h1{
+            font-size: 45px;
+            color: #7a3b63;
+            margin-bottom: 10px;
+        }
+
+        .hero p{
+            font-size: 18px;
+            color: #7a3b63;
+            margin-bottom: 25px;
+        }
+
+        .hero button{
+            background: #ffb6c9; 
+            color: #7a3b63;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 25px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .cakes{
+            display: flex;
+            justify-content: space-around;
+            padding: 40px 20px;
+        }
+
+        .card{
+            width: 30%;
+            background: #ffeef5;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .card img{
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .card h3{
+            color: #7a3b63;
+            margin-bottom: 8px;
+        }
+
+        footer{
+            text-align: center;
+            background: #ffd8e6;
+            padding: 15px;
+            color: #7a3b63;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 768px){
+            .cakes{
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .card{
+                width: 90%;
+                margin-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h3>Cake Delight</h3>
+    </header>
+
+    <section class="hero">
+        <h1>Fresh. Soft. Sweet.</h1>
+        <p>Enjoy the finest pastel-themed cakes baked with love.</p>
+        <button>Order Now</button>
+    </section>
+
+    <section class="cakes">
+        <div class="card">
+            <img src="strawberrry.jpg" alt="Cake 1">
+            <h3>Strawberry Cake</h3>
+            <p>Soft, creamy and topped with fresh berries.</p>
+        </div>
+
+        <div class="card">
+            <img src="vanilla1.jpg" alt="Cake 2">
+            <h3>Vanilla Dream</h3>
+            <p>A pastel-themed classic vanilla delight.</p>
+        </div>
+
+        <div class="card">
+            <img src="chocolate.jpeg" alt="Cake 3">
+            <h3>Chocolate Bliss</h3>
+            <p>Rich chocolate with a pastel touch.</p>
+        </div>
+    </section>
+
+    <footer>
+        © 2025 Cake Delight – Made with Love 
+    </footer>
+
+</body>
+</html>
